@@ -17,21 +17,6 @@ This project was built as part of my Java learning journey to:
 
 ---
 
-## 📸 Preview
-
-> （建议你运行程序后截图放到 /imgs 目录）
-
-```bash id="j8l6z5"
-=== Car Simulation System ===
-1. Create Car
-2. Start Engine
-3. Move Forward
-4. Show Status
-5. Exit
-```
-
----
-
 ## 🚀 Features
 
 * 🚗 Car creation and management
